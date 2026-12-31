@@ -34,8 +34,8 @@ export const HOURS = {
 
 /** Bölüme göre paket fiyatları: [Standart, Geleneksel, Mihrimah Sultan] */
 export const PRICES = {
-  men: [600, 1000, 1600],
-  women: [600, 1000, 1600],
+  men: [800, 1300, 2200],
+  women: [800, 1300, 2200],
 } as const
 
 export type Segment = keyof typeof PRICES

@@ -28,7 +28,7 @@ const businessSchema = {
   image: `${SITE_URL}${SCHEMA_IMAGE}`,
   telephone: CONTACT.phone,
   email: CONTACT.email,
-  priceRange: '600–1600 TRY',
+  priceRange: '800–2200 TRY',
   address: postalAddress,
   geo,
   openingHoursSpecification: [
@@ -48,9 +48,9 @@ const businessSchema = {
     },
   ],
   makesOffer: [
-    { '@type': 'Offer', name: 'Standart Hamam', price: '600', priceCurrency: 'TRY' },
-    { '@type': 'Offer', name: 'Geleneksel Hamam Paketi', price: '1000', priceCurrency: 'TRY' },
-    { '@type': 'Offer', name: 'Mihrimah Sultan Paketi', price: '1600', priceCurrency: 'TRY' },
+    { '@type': 'Offer', name: 'Standart Hamam', price: '800', priceCurrency: 'TRY' },
+    { '@type': 'Offer', name: 'Geleneksel Hamam Paketi', price: '1300', priceCurrency: 'TRY' },
+    { '@type': 'Offer', name: 'Mihrimah Sultan Paketi', price: '2200', priceCurrency: 'TRY' },
   ],
   mainEntity: faqsTr.map((f) => ({
     '@type': 'Question',

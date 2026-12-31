@@ -66,7 +66,7 @@ const tr: Dict = {
   'pkg.k': 'Paketler',
   'pkg.title': 'Fiyatlar ve içerikler',
   'pkg.note':
-    'Tüm paketlerde peştamal, havlu, terlik ve hamam kullanımı dahildir. Kadın ve erkek bölümleri tamamen ayrıdır; fiyatlar bölüme göre değişir.',
+    'Tüm paketlerde peştamal, havlu, terlik ve hamam kullanımı dahildir. Kadın ve erkek bölümleri tamamen ayrıdır; fiyatlar iki bölümde de aynıdır.',
   'tab.men': 'Erkekler',
   'tab.women': 'Kadınlar',
   'pkg.popular': 'En çok tercih edilen',
@@ -165,7 +165,7 @@ const en: Dict = {
   'pkg.k': 'Packages',
   'pkg.title': "Prices and what's included",
   'pkg.note':
-    "Every package includes peştamal, towel, slippers and use of the bath. The men's and women's sections are fully separate and prices differ by section.",
+    "Every package includes peştamal, towel, slippers and use of the bath. The men's and women's sections are fully separate and prices are the same in both.",
   'tab.men': 'Men',
   'tab.women': 'Women',
   'pkg.popular': 'Most chosen',
@@ -262,7 +262,7 @@ const ar: Dict = {
   'pkg.k': 'الباقات',
   'pkg.title': 'الأسعار والمحتويات',
   'pkg.note':
-    'كل الباقات تشمل الفوطة والمنشفة والشبشب واستخدام الحمّام. قسمُ الرجال وقسمُ النساء منفصلان تماماً، وتختلف الأسعار بحسب القسم.',
+    'كل الباقات تشمل الفوطة والمنشفة والشبشب واستخدام الحمّام. قسمُ الرجال وقسمُ النساء منفصلان تماماً، والأسعار واحدة في القسمين.',
   'tab.men': 'الرجال',
   'tab.women': 'النساء',
   'pkg.popular': 'الأكثر طلباً',
@@ -360,7 +360,7 @@ const ru: Dict = {
   'pkg.k': 'Пакеты',
   'pkg.title': 'Цены и состав',
   'pkg.note':
-    'Во все пакеты входят пештемаль, полотенце, тапочки и посещение хаммама. Отделения полностью раздельные, цены зависят от отделения.',
+    'Во все пакеты входят пештемаль, полотенце, тапочки и посещение хаммама. Отделения полностью раздельные, цены в обоих одинаковые.',
   'tab.men': 'Мужчины',
   'tab.women': 'Женщины',
   'pkg.popular': 'Выбирают чаще всего',
@@ -458,7 +458,7 @@ const es: Dict = {
   'pkg.k': 'Paquetes',
   'pkg.title': 'Precios y contenido',
   'pkg.note':
-    'Todos los paquetes incluyen peştamal, toalla, chanclas y uso del baño. Las secciones están separadas y los precios varían según la sección.',
+    'Todos los paquetes incluyen peştamal, toalla, chanclas y uso del baño. Las secciones están separadas y los precios son los mismos en ambas.',
   'tab.men': 'Hombres',
   'tab.women': 'Mujeres',
   'pkg.popular': 'El más elegido',
