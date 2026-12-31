@@ -32,7 +32,7 @@ export const HOURS = {
   women: '09:00 — 20:00',
 } as const
 
-/** Bölüme göre paket fiyatları: [Standart, Geleneksel, Mihrimah Sultan] */
+/** Bölüme göre paket fiyatları: [Hamam Girişi, Kese Köpük, Full Paket] */
 export const PRICES = {
   men: [800, 1300, 2200],
   women: [800, 1300, 2200],

@@ -48,9 +48,9 @@ const businessSchema = {
     },
   ],
   makesOffer: [
-    { '@type': 'Offer', name: 'Standart Hamam', price: '800', priceCurrency: 'TRY' },
-    { '@type': 'Offer', name: 'Geleneksel Hamam Paketi', price: '1300', priceCurrency: 'TRY' },
-    { '@type': 'Offer', name: 'Mihrimah Sultan Paketi', price: '2200', priceCurrency: 'TRY' },
+    { '@type': 'Offer', name: 'Hamam Girişi', price: '800', priceCurrency: 'TRY' },
+    { '@type': 'Offer', name: 'Kese Köpük', price: '1300', priceCurrency: 'TRY' },
+    { '@type': 'Offer', name: 'Full Paket', price: '2200', priceCurrency: 'TRY' },
   ],
   mainEntity: faqsTr.map((f) => ({
     '@type': 'Question',
